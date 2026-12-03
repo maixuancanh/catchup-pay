@@ -162,7 +162,6 @@ export function RecoveryWorkbench({ onLive }: { onLive: () => void }) {
         <a className="bench-button" href={baseExplorer('tx', outage.repair)}>Early refill</a>
         <a className="bench-button" href={baseExplorer('tx', lateOutage.repair)}>Late refill</a>
         <a className="bench-button" href={'https://lasna.reactscan.net/tx/' + outage.recoveryReaction}>Lasna reaction</a>
-        <a className="bench-button primary" href="/catchup-pay-demo.mp4">Watch the testnet demo</a>
       </div>
     </section>
 

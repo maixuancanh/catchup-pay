@@ -35,4 +35,4 @@ The first two idle hours used 0.157931 lREACT, or 0.0789655 lREACT per hour on L
 
 After a scheduler refill on December 2, both networks reported zero debt. A fresh wallet claimed 100 TEST, created a schedule, and received one on-time payout of 30 TEST through the callback proxy. Its transaction nonce stayed at 2 through the payout. The test schedule was cancelled afterwards. [Refill](https://lasna.reactscan.net/tx/0x176dc611aff3f9219b55eab9a421542230a548ff8e2e5527deb8f91f56c55715) · [Payout](https://sepolia.basescan.org/tx/0x39e8b452b4a6eed5087691dada4f17fa965225a5883be42e731af6c7bafb9510) · [Smoke-test record](evidence/shared-recovery-v2-live-restored.json)
 
-Watch the [shared testnet demo, 1 minute 58 seconds](https://catchup-pay.vercel.app/catchup-pay-demo.mp4). The captioned recording shows a fresh schedule, its payout and both outage outcomes. The [public source and setup guide](https://github.com/maixuancanh/catchup-pay) include the contract code and local verification steps.
+The [public source and setup guide](https://github.com/maixuancanh/catchup-pay) include the contract code and local verification steps.

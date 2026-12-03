@@ -2,7 +2,7 @@
 
 CatchUp Pay recovers missed household payments after an automation outage. Before setting a schedule, the payer chooses which overdue payments can be made up and how much they can cost. When Reactive resumes, the vault checks the current policy and settles eligible payments. The family payment can be made up once. A canceled service receives zero, even if an old callback arrives later. [Reviewer guide](SUBMISSION.md)
 
-[Open the app](https://catchup-pay.vercel.app/) · [Compare recovery receipts](https://catchup-pay.vercel.app/#proof) · [Watch the shared testnet demo](https://catchup-pay.vercel.app/catchup-pay-demo.mp4)
+[Open the app](https://catchup-pay.vercel.app/) · [Compare recovery receipts](https://catchup-pay.vercel.app/#proof)
 
 ## Shared testnet app
 
