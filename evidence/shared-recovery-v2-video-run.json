@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "hub": "0xf325bc70017b8de4a0f5f109a7aeea498cac35c7",
+  "payer": "0x0f2084A62f56F1C86aF7562dB7fb0aFa5659440f",
+  "browser": "Chrome with a local test signer",
+  "transactions": {
+    "claimTestCredit": "0x1f04ed8ce3d7b1821354eb0055b5666763da926815f64492bbd30d064186e56e",
+    "setPlan": "0x47c4f436b29b2523103d559b350f0fde32db6367869d0f9348997cea821420f5",
+    "cancelPlan": "0xb3ab58e67600e250293b29d8e5727763fe9a1c81e1a8dbee82465dd7d2365593"
+  },
+  "gasFunding": "0x0f69ea69a2cf709196f4bf72644adc300970ed9d08a86aad58f4c52dbedad1a8",
+  "explorerWebm": "page@0df7fbbb64cbfa3c715933cfde6c2b9c.webm",
+  "payout": "0xbec40209634cf7af591fbde91a962675abc76bf5a2bfd1a4ee08813f84a20179",
+  "receiptUrl": "https://sepolia.basescan.org/tx/0xbec40209634cf7af591fbde91a962675abc76bf5a2bfd1a4ee08813f84a20179",
+  "activity": "Family allowance · Version 1 · Period 1 · 30 TEST · On time View payment",
+  "marks": {
+    "home": 1.3396432,
+    "how": 10.8463153,
+    "simulation": 18.889166099999997,
+    "homeProof": 30.816874600000002,
+    "live": 37.819054799999996,
+    "schedule": 44.811828399999996,
+    "wait": 56.2882413,
+    "payout": 95.90287760000001,
+    "explorer": 106.94023139999999,
+    "end": 117.53782360000001
+  },
+  "webm": "page@6aa4594b5a3ac2b7e65130f5b0584b62.webm"
+}

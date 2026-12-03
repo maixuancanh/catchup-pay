@@ -1,0 +1,70 @@
+{
+  "release": "recovery-v2",
+  "hub": "0xf325bc70017b8de4a0f5f109a7aeea498cac35c7",
+  "scheduler": "0xba3a4a2b6373be480c6393aa6b86476404f2379c",
+  "chainIds": {
+    "base": 84532,
+    "lasna": 5318007
+  },
+  "transactions": {
+    "schedulerDeploy": {
+      "hash": "0xafcc1e2d6bd84075b4193848ddc50b052ac9ede9d14e08ead685a45e7eff3509",
+      "block": 9602598
+    },
+    "hubDeploy": {
+      "hash": "0x70acfec8354735dd2378a18b3249c6ba4888d17ddf091a1cdb1ecdce2f95567c",
+      "block": 65531578
+    },
+    "reactiveFunding": {
+      "hash": "0x88f935aa8727866fa36a66b19ae09946490e9d3fb57e5ecb9aad127478fad7f1",
+      "block": 9603161
+    },
+    "callbackFunding": {
+      "hash": "0x958a73a8406220c43e4c411515f8416f4bd257838291ccad2143975c6f6848ee",
+      "block": 65957212
+    },
+    "link": {
+      "hash": "0x25b3d7597b7f1b9a3baff125cd08403a2db99997d128ed269f19c0df442a2546",
+      "block": 9681355
+    }
+  },
+  "latest": {
+    "baseBlock": 65993342,
+    "lasnaBlock": 9688001,
+    "lasnaTimestamp": 1796120538,
+    "activePayers": 0,
+    "base": {
+      "reserves": 2996494251600000,
+      "debt": 0
+    },
+    "lasna": {
+      "reserves": 1329101300000000000,
+      "debt": 0
+    }
+  },
+  "idle": {
+    "status": "pass",
+    "lasnaBlocks": [
+      9681355,
+      9687985
+    ],
+    "timestamps": [
+      1796113320,
+      1796120520
+    ],
+    "baseBlocksChecked": [
+      65957256,
+      65993260
+    ],
+    "before": {
+      "reserves": 1500000000000000000,
+      "debt": 0
+    },
+    "after": {
+      "reserves": 1342069000000000000,
+      "debt": 0
+    },
+    "costWei": 157931000000000000,
+    "lreactPerHour": 0.0789655
+  }
+}

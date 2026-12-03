@@ -1,0 +1,58 @@
+{
+  "phase": "deployed",
+  "owner": "0xa66df320C12a84410E05e23c1c519c3A1C000d7e",
+  "reactive": "0x33382eb637607a735b30885600839ab9af6aeb42",
+  "vault": "0xe7abb05b0f63e050f5c107c499adb429418d09cc",
+  "token": "0xc359af2ecaf10d42688c37793d686c72770901d5",
+  "receipts": [
+    {
+      "status": "0x1",
+      "chainId": 5318007,
+      "hash": "0x4491a5682fd2266ddda3b83f637891a9e5313390fd77ce98eabe3a8dad0c8d11",
+      "blockNumber": "0x90a140",
+      "step": "deployReactive"
+    },
+    {
+      "status": "0x1",
+      "chainId": 5318007,
+      "hash": "0x92f9d5091f77994475a30eb56b63a31652ce6fd3934a7540fabd09e6d57709f8",
+      "blockNumber": "0x90a142",
+      "step": "deployReactive"
+    },
+    {
+      "status": "0x1",
+      "chainId": 84532,
+      "hash": "0xa5dd81bccaef5361d381a77ceb37eab2447a4199f8a6651616cfa599a4836df2",
+      "blockNumber": "0x3dda3c1",
+      "step": "deployVault"
+    },
+    {
+      "status": "0x1",
+      "chainId": 84532,
+      "hash": "0xc2a546901d2ef0fc0483f5ea9cf82f53ebfcb103ecd19f3f476adc44f2fee41d",
+      "blockNumber": "0x3dda3c4",
+      "step": "deployVault"
+    },
+    {
+      "status": "0x1",
+      "chainId": 84532,
+      "hash": "0xf54c2c5c65dc84c5a3229a6fb5f9ca47058c47d927ea6e18a66ba836317adffa",
+      "blockNumber": "0x3dda3c7",
+      "step": "deployVault"
+    },
+    {
+      "status": "0x1",
+      "chainId": 84532,
+      "hash": "0x36fd95ce0c98474f3171ba07c899350515da5cb1d6779e3c23942d3c5ac01474",
+      "blockNumber": "0x3dda3ca",
+      "step": "deployVault"
+    },
+    {
+      "status": "0x1",
+      "chainId": 5318007,
+      "hash": "0x15a0762fbe86f4fbbaf4cb9c66f1737a50fcb5d9bb9972f07f94ea07e168c68e",
+      "blockNumber": "0x90a16d",
+      "step": "configure"
+    }
+  ]
+}

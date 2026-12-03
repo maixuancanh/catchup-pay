@@ -1,0 +1,33 @@
+{
+  "result": "pass",
+  "hub": "0xf325bc70017b8de4a0f5f109a7aeea498cac35c7",
+  "scheduler": "0xba3a4a2b6373be480c6393aa6b86476404f2379c",
+  "refill": "0x176dc611aff3f9219b55eab9a421542230a548ff8e2e5527deb8f91f56c55715",
+  "payer": "0x1b975a15989a4D642602e25C1Fcc77D34A0B45B8",
+  "before": {
+    "lasnaBlock": "9735971",
+    "baseBlock": "66254303",
+    "lasnaDebt": "0",
+    "lasnaReserve": "1988453000000000000",
+    "baseDebt": "0",
+    "baseReserve": "2973189487610114"
+  },
+  "payerFunding": "0x57ffcd828ce8ba699f4f18be5c862897c86b97139c06aeec357926dac4d9c329",
+  "claim": "0xa7004a7e00c81e0a4b034e1aae3055db714d7eebe0620d3e7f98aaad75a9eb7e",
+  "vault": "0x09a24D57598A082B1c5E186e4bb9c35CA3Ae8bA5",
+  "due": "1796172763",
+  "setup": "0x358885c7d1452c2fbfe5408d23dac19add6aeaa83dd3ea6955d0e65b6a2e4227",
+  "nonceAtSetup": 2,
+  "nonceAtPayout": 2,
+  "payout": "0x39e8b452b4a6eed5087691dada4f17fa965225a5883be42e731af6c7bafb9510",
+  "paidTEST": 30,
+  "cleanup": "0x0cf44acf20a62fee85c3353141647fe0e6485fe6a7d674bc10a48b03cd301330",
+  "after": {
+    "lasnaBlock": "9736016",
+    "baseBlock": "66254534",
+    "lasnaDebt": "0",
+    "lasnaReserve": "1873336000000000000",
+    "baseDebt": "0",
+    "baseReserve": "2971266478610114"
+  }
+}

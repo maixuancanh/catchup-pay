@@ -1,0 +1,73 @@
+.review-page .main { max-width: 980px; gap: 18px; padding-top: clamp(24px, 5vw, 48px); }
+.review-page .hero h1 { color: #222a38; }
+.review-page .hero p { color: #414c60; }
+.paper-panel,
+.review-page .card {
+  background: #faf8f0;
+  border: 1px solid #424551;
+  border-radius: 4px 3px 5px 3px;
+  box-shadow: 2px 3px #424551;
+  color: #222a38;
+  min-width: 0;
+}
+.paper-panel { padding: clamp(14px, 3vw, 24px); }
+.review-page [hidden] { display: none; }
+.review-page :is(.button, .paper-switch button) {
+  min-height: 42px;
+  background: #faf8f0;
+  color: #222a38;
+  border: 1px solid #424551;
+  border-radius: 4px 3px 5px 3px;
+  font: 400 1.05rem/1.25 var(--font-hand);
+}
+.review-page .button.primary { box-shadow: 2px 2px #424551; }
+.review-page :is(.button, .paper-switch button):is(:hover, [aria-pressed="true"]) { background: #efead9; }
+.paper-switch { display: flex; flex-wrap: wrap; gap: 8px; }
+.paper-switch button { padding: 6px 12px; }
+.paper-switch button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
+.review-page .mode-switch button[aria-pressed="true"] { background: #faf8f0; border: 1px solid #424551; box-shadow: 1px 2px #424551; }
+.review-page .schedule-review { background: #e9edf3; overflow-wrap: anywhere; }
+.review-page .judge-fields input:not([type="checkbox"]) { border-color: #787e8b; background: #fffdf7; border-radius: 4px; }
+.live-funding { border-top: 1px dashed #8d9099; padding-top: 10px; font-size: 13px; overflow-wrap: anywhere; }
+.live-schedules { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 14px; align-items: start; }
+.live-schedules .judge-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.review-page .recorded-run, .replay-notebook, .replay-entry { display: grid; gap: 10px; }
+.recorded-run p, .replay-entry p { color: #414c60; line-height: 1.5; }
+.replay-entry { border-top: 1px dashed #8d9099; margin-top: 4px; padding-top: 12px; }
+.review-page .recorded-totals { margin: 4px 0; }
+.review-page a { overflow-wrap: anywhere; }
+.live-motion {
+  --motion-ink: #29457c;
+  display: grid; gap: 7px; padding: 12px 14px;
+  border: 1px dashed #788398; border-radius: 4px; background: #edf0f4; color: #222a38;
+}
+.settlement-motion { background: #faf8f0; }
+.live-motion[data-phase="interrupted"], .live-motion[data-phase="skipped"] { --motion-ink: #893d2f; }
+.live-motion-route { display: grid; grid-template-columns: auto minmax(18px, 130px) auto; justify-content: start; align-items: center; gap: 9px; }
+.live-motion-route span, .live-motion a { display: inline-flex; align-items: center; gap: 6px; width: fit-content; }
+.live-motion-route span { color: var(--motion-ink); font: 700 1.03rem var(--font-hand); }
+.live-motion-route i { position: relative; border-top: 2px dashed var(--motion-ink); }
+.live-motion-route i::after {
+  content: ""; position: absolute; inset: -5px auto auto 0;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--motion-ink);
+}
+.live-motion[data-phase="wallet"] .live-motion-route span:first-child svg { animation: live-wallet 950ms ease-in-out 3; }
+.live-motion[data-phase="pending"] .live-motion-route i::after { animation: live-travel 1100ms ease-in-out 3; }
+.live-motion:is([data-phase="settled"], [data-phase="confirmed"]) .live-motion-route i {
+  border-top-style: solid;
+}
+.live-motion:is([data-phase="settled"], [data-phase="confirmed"]) .live-motion-route i::after {
+  left: calc(100% - 8px); animation: live-travel 600ms ease-out;
+}
+.live-motion[data-phase="skipped"] .live-motion-route i::after { left: 48%; animation: live-stop 360ms ease-out; }
+.live-motion p, .live-motion a { font-size: 13px; }
+@keyframes live-travel { from { left: 0; } to { left: calc(100% - 8px); } }
+@keyframes live-stop { from { left: 0; } to { left: 48%; } }
+@keyframes live-wallet { 50% { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) {
+  .live-motion .live-motion-route i::after, .live-motion .live-motion-route svg { animation: none !important; }
+}
+
+@media (max-width: 700px) {
+  .live-schedules { grid-template-columns: minmax(0, 1fr); }
+}

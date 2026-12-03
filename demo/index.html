@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CatchUp Pay · testnet demo</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,sans-serif; background:#101817; color:#f3f8f4; }
+#demo { position:relative; width:100%; height:100%; overflow:hidden; background:#101817; }
+.clip { position:absolute; inset:0; padding:65px 76px; background:#101817; }
+.mark { color:#87e5b5; font-size:23px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+h1 { font-size:80px; line-height:1.03; margin:48px 0 30px; }
+h2 { font-size:56px; line-height:1.06; margin:24px 0; }
+p { font-size:29px; line-height:1.35; margin:16px 0; color:#c9d6d1; }
+.small { font-size:21px; }
+.cols { display:grid; grid-template-columns: 415px 1fr; align-items:center; gap:35px; height:100%; }
+.panel { border:1px solid #375450; border-radius:20px; background:#182624; padding:24px; }
+img { display:block; width:100%; border-radius:12px; }
+.row { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:27px 0; }
+.number { font-size:65px; font-weight:750; color:#87e5b5; }
+.code { font-family:monospace; color:#9ce9c5; font-size:22px; }
+.item { border-bottom:1px solid #375450; padding:14px 0; font-size:25px; }
+.item:last-child { border-bottom:0; }
+</style>
+</head>
+<body>
+<main id="demo" data-composition-id="catchup-demo" data-width="1280" data-height="720" data-duration="58" data-fps="24">
+ <section class="clip" data-start="0" data-duration="8" data-track-index="1"><div class="content">
+  <div class="mark">Reactive Omni Buildathon</div><h1>CatchUp Pay</h1>
+  <p>Recurring payments that recover after an interruption.</p>
+  <p class="small">Set It and Forget It · Lasna and Base Sepolia</p>
+ </div></section>
+ <section class="clip" data-start="8" data-duration="11" data-track-index="1"><div class="content cols">
+  <div><div class="mark">The policy</div><h2>Choose what can catch up.</h2><p>Family allowance can make up one recent period. Service bills pay only within their grace window.</p><p class="small">The starting vault holds 100 TEST.</p></div>
+  <div class="panel"><img src="assets/before.png" alt="Payment replay with a funded vault and two schedules"></div>
+ </div></section>
+ <section class="clip" data-start="19" data-duration="11" data-track-index="1"><div class="content cols">
+  <div><div class="mark">Controlled testnet interruption</div><h2>Cancel while delivery is paused.</h2><p>The cancellation lands on Base. On resume, Reactive refreshes the plans and checks eligibility on its next ticks.</p></div>
+  <div class="panel"><img src="assets/recovery.png" alt="Illustrated payment recovery showing family paid and service canceled"><p class="small">Illustrative replay</p></div>
+ </div></section>
+ <section class="clip" data-start="30" data-duration="15" data-track-index="1"><div class="content">
+  <div class="mark">Verified public testnet receipts</div><h2>One catch-up payment landed.</h2>
+  <div class="row"><div class="panel"><div class="number">30</div>Family received</div><div class="panel"><div class="number">0</div>Canceled service received</div><div class="panel"><div class="number">70</div>Vault balance</div></div>
+  <div class="item">Lasna Cron10 <span class="code">0x554f…a93e</span></div>
+  <div class="item">Reactive execution <span class="code">0xf1d3…561e</span></div>
+  <div class="item">Base callback <span class="code">0x9d4a…d4a8</span> · block 64,872,467</div>
+ </div></section>
+ <section class="clip" data-start="45" data-duration="13" data-track-index="1"><div class="content cols">
+  <div><div class="mark">Review the run</div><h2>From tick to transfer.</h2><p>Inspect the receipts and historical balances in the demo evidence panel.</p><p class="small">Repeated delivery is tested locally. A later, on-time period is a separate payment.</p></div>
+  <div class="panel"><img src="assets/receipts.png" alt="Receipt panel checks the recovery transactions and token balances"></div>
+ </div></section>
+</main>
+<script>
+  const timeline = gsap.timeline({paused:true});
+  document.querySelectorAll('.clip').forEach(scene => {
+    timeline.fromTo(scene.firstElementChild, {opacity:0, y:14}, {opacity:1, y:0, duration:.4, ease:'power2.out'}, Number(scene.dataset.start));
+  });
+  window.__timelines = window.__timelines || {};
+  window.__timelines['catchup-demo'] = timeline;
+</script>
+</body>
+</html>

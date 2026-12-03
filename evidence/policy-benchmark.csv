@@ -1,0 +1,4 @@
+Policy,Family TEST,Service TEST,Vault TEST,Shortfall TEST,Excess TEST
+skip,0,0,100,30,0
+all,60,0,40,0,30
+catchup,30,0,70,0,0

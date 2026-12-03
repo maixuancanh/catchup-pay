@@ -1,0 +1,37 @@
+{
+  "source": "reserves(address) at the block before and the block containing each sampled transaction",
+  "reactive": "0x33382eb637607a735b30885600839ab9af6aeb42",
+  "vault": "0xe7abb05b0f63e050f5c107c499adb429418d09cc",
+  "observations": [
+    {
+      "label": "Recovery reaction",
+      "chainId": 5318007,
+      "block": 9481331,
+      "tx": "0xf1d3a1b7f7084f35e81b24fb162704c18a110d196ada348dc0eb454e0310561e",
+      "beforeWei": "1141373900000000000",
+      "afterWei": "1122242700000000000",
+      "deltaWei": "19131200000000000",
+      "gasUsed": 140524
+    },
+    {
+      "label": "Cron with no outgoing callback",
+      "chainId": 5318007,
+      "block": 9481341,
+      "tx": "0xfe2cebcb467dd3b450764fa5f1805156ba40ddb2c20447164a316328107f299b",
+      "beforeWei": "1108652200000000000",
+      "afterWei": "1095780000000000000",
+      "deltaWei": "12872200000000000",
+      "gasUsed": 77934
+    },
+    {
+      "label": "Base recovery callback",
+      "chainId": 84532,
+      "block": 64872467,
+      "tx": "0x9d4af175189cb22357f788a598f1aeee617ecbb946751bf7175eb3e1a6fbd4a8",
+      "beforeWei": "2998565358000000",
+      "afterWei": "2997593250600000",
+      "deltaWei": "972107400000",
+      "gasUsed": 125486
+    }
+  ]
+}

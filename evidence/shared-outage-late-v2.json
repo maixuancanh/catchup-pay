@@ -1,0 +1,64 @@
+{
+  "hub": "0x29ab4b540f6b863708fac2b07246e55e1dac4da8",
+  "scheduler": "0x5017555b428f75eddb243a9ab129253523cb4575",
+  "payer": "0x8E5D63a1BF48936747A57524edbf2B0CF61c6Ac6",
+  "repairOperator": "0x94Baf4f7A0f7d23dC7238Ac99F791Ec4EcE5B782",
+  "token": "0x4e3FA65D6Fc281eA4877874740203362189b4826",
+  "mode": "after-expiry",
+  "result": "pass",
+  "payerClaim": "0x024256cf193816f3e77ae1281b86f2fa1ca514486520df0462cb24c25383f616",
+  "vault": "0x7C6Eb0EC9cdC7718a1838E654A671de81b391b82",
+  "due": "1796158658",
+  "payerSchedule": "0xeafc30043d8e4a2164b50919d7b8702fe9e39693d6613720566a5d9f7997a4e9",
+  "payerNonceAfterSetup": 10,
+  "missedBlock": "66184277",
+  "missedTimestamp": "1796158724",
+  "proxyDebtBefore": "584291400000",
+  "vaultBefore": "100000000000000000000",
+  "requestsDuringOutage": [
+    {
+      "hash": "0x68765316eda0c031d6cce37634f73a87b3b105c15afe52c9c0b1a5ce8596a43e",
+      "block": "0x945cab"
+    },
+    {
+      "hash": "0x2c9e827c3211f08dbc4d53ac10f155902be57bc27df0221bac8b7c144531b56b",
+      "block": "0x945cb5"
+    },
+    {
+      "hash": "0x27030d1a0db2ec0306a3c19a3c437adaad7ae1b7bd4e50ff56e29489ef64f8b7",
+      "block": "0x945cbf"
+    },
+    {
+      "hash": "0x1d962fbcb5fc1b6cda6d1b560fe8563ef4ed88cc7bcb230d02eafa08a8f8ffbd",
+      "block": "0x945cc9"
+    },
+    {
+      "hash": "0xeb8ecb53b1429552b6e8680471aa73cda968bdc9ad27d63526a48d3b856ab07d",
+      "block": "0x945cd3"
+    },
+    {
+      "hash": "0xa140efc0675d59da663fa3dab27641b0f11acb7e28838a9099d5e4c7a6dbf438",
+      "block": "0x945cdd"
+    },
+    {
+      "hash": "0xb231f8f527ba9066a02656b040a342d19216fd5dfcc588f9c56cfdc64ad0058c",
+      "block": "0x945ce7"
+    }
+  ],
+  "expiredBlock": "66186348",
+  "expiry": "1796159138",
+  "vaultAtExpiry": "100000000000000000000",
+  "debtAtExpiry": "584291400000",
+  "repair": "0x8a9d5be223a53e42d3201e989735cfb7d5a0aa0e2a638c5a9154107753ec8ccf",
+  "repairTimestamp": "1796159139",
+  "proxyDebtAfter": "0",
+  "expiryCallback": "0xa68d014529da09268b59fa73f80c500cfc496260a58ef6348ccf6ac86fb37eec",
+  "expiryCallbackBlock": "66186360",
+  "callback": "0xf605fd8c9315515b01dc33f9c8e47556da7d98c8e150d8503ab2fb9d11f5f446",
+  "callbackBlock": "66186965",
+  "paidSlot": "1",
+  "vaultAfter": "70000000000000000000",
+  "recipientAfter": "30000000000000000000",
+  "payerNonceAfterPayout": 10,
+  "payerCleanup": "0xb4220dd951dce8915310bf5fa676162832df900cc00fc1d419d7a2e2584e0139"
+}

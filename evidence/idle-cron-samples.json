@@ -1,0 +1,51 @@
+{
+  "scheduler": "0x33382eb637607a735b30885600839ab9af6aeb42",
+  "method": "Historical Cron10 reactions without emitted logs, reserve delta across each reaction block",
+  "samples": [
+    {
+      "block": 9481341,
+      "timestamp": 1795896371,
+      "origin": "0xb41f37797e64ab5260bd03d3e07a3a7e9474984b8c9905e1fe55100c71e93510",
+      "reaction": "0xfe2cebcb467dd3b450764fa5f1805156ba40ddb2c20447164a316328107f299b",
+      "beforeWei": "1108652200000000000",
+      "afterWei": "1095780000000000000",
+      "reserveDeltaWei": "12872200000000000"
+    },
+    {
+      "block": 9481351,
+      "timestamp": 1795896382,
+      "origin": "0x9deafb980d67714bb96fea442b641f24d1d6a2d26851d9d6819bcfcf525a1da8",
+      "reaction": "0xe26010c485bf9fbaf70a3a730cb9359e4f0314f4e89a226496825f607581676d",
+      "beforeWei": "1095780000000000000",
+      "afterWei": "1082907800000000000",
+      "reserveDeltaWei": "12872200000000000"
+    },
+    {
+      "block": 9481361,
+      "timestamp": 1795896392,
+      "origin": "0x7ab91c4b09d9373e55a0f14f56a2422ba8785c3fcc441650689446700b3bef57",
+      "reaction": "0xafabfe7af2a11edaf990d2e89e031fa799b23b7718c80e17fa6a7f3f909eb06f",
+      "beforeWei": "1082907800000000000",
+      "afterWei": "1070035600000000000",
+      "reserveDeltaWei": "12872200000000000"
+    },
+    {
+      "block": 9481371,
+      "timestamp": 1795896403,
+      "origin": "0x724dedf0dcd8884aa94fc0eff6147402b9f77bbdc8a86f2146182b2dac035850",
+      "reaction": "0x309b726bbdb6cf2fa1fa30d2f790f0d70b41b16bbe299d7eddd42ff65b66d1f0",
+      "beforeWei": "1070035600000000000",
+      "afterWei": "1057163400000000000",
+      "reserveDeltaWei": "12872200000000000"
+    },
+    {
+      "block": 9481381,
+      "timestamp": 1795896414,
+      "origin": "0xd1f749b65e6563bb6990e9c8aebb8c2377f6e7da5f132dfc8c6d57de3507a7e9",
+      "reaction": "0x1115ccd28c88f0e4c54b54eeb8f57a9fbc71d25cdd84ef1b4cdcfd1eb9747f0e",
+      "beforeWei": "1057163400000000000",
+      "afterWei": "1044291200000000000",
+      "reserveDeltaWei": "12872200000000000"
+    }
+  ]
+}

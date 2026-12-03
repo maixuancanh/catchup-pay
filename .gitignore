@@ -1,0 +1,15 @@
+/lib/
+/out/
+/cache/
+/broadcast/
+/node_modules/
+/web/node_modules/
+/web/dist/
+/web/internal/dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+
+/demo/online/
+*.key

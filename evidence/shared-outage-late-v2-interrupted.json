@@ -1,0 +1,54 @@
+{
+  "hub": "0x29ab4b540f6b863708fac2b07246e55e1dac4da8",
+  "scheduler": "0x5017555b428f75eddb243a9ab129253523cb4575",
+  "payer": "0xa70c17Ed09bE2449EE5d4b337c0ff2eC2044a1c4",
+  "repairOperator": "0x94Baf4f7A0f7d23dC7238Ac99F791Ec4EcE5B782",
+  "token": "0x4e3FA65D6Fc281eA4877874740203362189b4826",
+  "mode": "after-expiry",
+  "result": "interrupted",
+  "payerClaim": "0x08074cef329fcd499eb4b6d95ac890d0b10967cdd729829778f458e4e0c64dcf",
+  "vault": "0xb5559fF8fF7dA5b7E7471bDC4DdbA2aE1fA984C9",
+  "due": "1796156484",
+  "payerSchedule": "0x59e247a2a7f1efe96d68f2b779f833c049366941abd7f178346a6a2bcdc17d80",
+  "payerNonceAfterSetup": 8,
+  "missedBlock": "66173409",
+  "missedTimestamp": "1796156550",
+  "proxyDebtBefore": "584291400000",
+  "vaultBefore": "100000000000000000000",
+  "requestsDuringOutage": [
+    {
+      "hash": "0x5314483ca3b71a272d8f30e24acf403f2e93c0131c5ee099e1be7d87cd88af95",
+      "block": "0x9454e5"
+    },
+    {
+      "hash": "0x88b24a1ab81b5a7f4a8bef13f530f77b1319d79f617d75e994f06fcc037f9f2c",
+      "block": "0x9454ef"
+    },
+    {
+      "hash": "0x0e3cc49a1f0465837933a22c94b4e1d841f40acb0a98da993e12a1e9bd93dff9",
+      "block": "0x9454f9"
+    },
+    {
+      "hash": "0x459b7c6f759d45faa428a336b45c918b6e3cba74f17fed2ad275c80d386c9ee0",
+      "block": "0x945503"
+    },
+    {
+      "hash": "0x93b2b94ea1e219e8eb1571cf7d16c1a8bc786c5d40a951cdd07509d0f4116b8c",
+      "block": "0x94550d"
+    },
+    {
+      "hash": "0xf832672cae27e77220fe1d18d79a92c7894fa3f0b52558a9ec68f5e65a7db255",
+      "block": "0x945517"
+    }
+  ],
+  "observation": {
+    "block": "66176141",
+    "timestamp": "1796157097",
+    "baseDebt": "584291400000",
+    "baseReserve": "0",
+    "lasnaReserve": "0",
+    "vaultBalance": "100000000000000000000",
+    "nonce": 8
+  },
+  "payerCleanup": "0xcf59c44c3f4fb062cd3d3d1cf21d04945ecf0171e68894d401a6a3797fbd3308"
+}

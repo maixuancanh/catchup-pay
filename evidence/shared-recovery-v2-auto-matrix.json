@@ -1,0 +1,111 @@
+{
+  "release": "recovery-v2",
+  "hub": "0xf325bc70017b8de4a0f5f109a7aeea498cac35c7",
+  "scheduler": "0xba3a4a2b6373be480c6393aa6b86476404f2379c",
+  "mechanism": "User pauses and resumes schedules on live testnet",
+  "token": "0x44395781d575F3C608465C635686E0f5846C893f",
+  "cases": [
+    {
+      "case": "catch-up",
+      "payer": "0x94Baf4f7A0f7d23dC7238Ac99F791Ec4EcE5B782",
+      "expectedTEST": "30",
+      "claim": "0x4e8867fac8257c133da761c14382758cf760f57ef0debec8c141dad01af0bd73",
+      "vault": "0xB298f3c0fE66EDD4B319B83C840c82FC3F16d2FB",
+      "pause": "0x0824aee5fa6609be8c95f08fc0c0e56245268204a8a05bfe08116f17139f837e",
+      "setup": "0xee20d52efec249b77840ee53279e0d541de475c3c5a3acb52df6557e1cde7360",
+      "setupBlock": "65993746",
+      "serviceSetup": "0x5fa326d08c8acc991f378ab4cdb052c94ad41f523ccf937c73368cc9748b9568",
+      "serviceCancel": "0x2e24b2897512369f72a9bd07da3f3480f757002002f79402658042e32a5b1c1c",
+      "resume": "0xfc7f471e54744149288a5814adf67ee42ec50ea987006ba49748255e5c2ac2d4",
+      "observedBlock": "65995208",
+      "payouts": [
+        {
+          "hash": "0x6f4b8ec3495f87fa4c5be1ee35128a7c0825638424249ca9f0d54ae335a48723",
+          "planId": 0,
+          "version": "1",
+          "slot": "0",
+          "recipient": "0x94Baf4f7A0f7d23dC7238Ac99F791Ec4EcE5B782",
+          "amount": "30000000000000000000",
+          "caughtUp": true,
+          "catchUpRemaining": "0"
+        }
+      ],
+      "skips": [],
+      "transfers": [
+        {
+          "hash": "0x6f4b8ec3495f87fa4c5be1ee35128a7c0825638424249ca9f0d54ae335a48723",
+          "from": "0xB298f3c0fE66EDD4B319B83C840c82FC3F16d2FB",
+          "to": "0x94Baf4f7A0f7d23dC7238Ac99F791Ec4EcE5B782",
+          "value": "30000000000000000000"
+        }
+      ],
+      "vaultBalanceWei": "70000000000000000000",
+      "passed": true,
+      "cleanupPlan0": "0x4e9c38b760237ae670dc308947debb1cf8f663ea52e31988c171fc9e7f5b4c69"
+    },
+    {
+      "case": "expired",
+      "payer": "0x8E5D63a1BF48936747A57524edbf2B0CF61c6Ac6",
+      "expectedTEST": "0",
+      "claim": "0xb9687b492ac7794cd3b3fa80974f9a93503c02738b2b45af0712c1cae5dedf7b",
+      "vault": "0x4FAc773F492C07B85187EA627688Ae555FBde81B",
+      "pause": "0x2eab664742c825ccc2c981c2718f2a39a3dc7ee67d9266c8529fcb55e457a9ec",
+      "setup": "0x5f9c89377aebb4654d89fd28ac8dc919da7a1b6dbd18709a73c2680442565138",
+      "setupBlock": "65993750",
+      "resume": "0xde936e0d192248b4c722d2b4144beba341eb040481b3162f7a5f32b5f4cd69c5",
+      "observedBlock": "65995208",
+      "payouts": [],
+      "skips": [
+        {
+          "hash": "0x727e50a8201d0b3d89a07ceba4a6f10c681c4e06f06d60955808b2e4bde1aa62",
+          "planId": 0,
+          "version": "1",
+          "firstSlot": "0",
+          "lastSlot": "0",
+          "reason": 1
+        }
+      ],
+      "transfers": [],
+      "vaultBalanceWei": "100000000000000000000",
+      "passed": true,
+      "cleanupPlan0": "0xa00ade833b7c4f6dc161f7b860b50c04a0413e95d5a1f708eebbbd5ffe9860c0"
+    },
+    {
+      "case": "on-time",
+      "payer": "0xa70c17Ed09bE2449EE5d4b337c0ff2eC2044a1c4",
+      "expectedTEST": "30",
+      "claim": "0x9ccb73219e923f09a22899dded755f7c22aa1ea019b666955f9c4e16e03fd670",
+      "vault": "0xd94E7bf2cF15ffaeD52A0c5a23E09E0F1e18f72B",
+      "setup": "0xaaeccc17a93fe5d000a5e0f49eae342d5cd63e963fd1932f02b87144e2635ea9",
+      "setupBlock": "65993755",
+      "observedBlock": "65995208",
+      "payouts": [
+        {
+          "hash": "0x6b69ce1d83f0c8cf9dda5ad9d9c1146ac5f2dfa6f1b453e34def4f262f2c7816",
+          "planId": 0,
+          "version": "1",
+          "slot": "0",
+          "recipient": "0xa70c17Ed09bE2449EE5d4b337c0ff2eC2044a1c4",
+          "amount": "30000000000000000000",
+          "caughtUp": false,
+          "catchUpRemaining": "30000000000000000000"
+        }
+      ],
+      "skips": [],
+      "transfers": [
+        {
+          "hash": "0x6b69ce1d83f0c8cf9dda5ad9d9c1146ac5f2dfa6f1b453e34def4f262f2c7816",
+          "from": "0xd94E7bf2cF15ffaeD52A0c5a23E09E0F1e18f72B",
+          "to": "0xa70c17Ed09bE2449EE5d4b337c0ff2eC2044a1c4",
+          "value": "30000000000000000000"
+        }
+      ],
+      "vaultBalanceWei": "70000000000000000000",
+      "passed": true,
+      "cleanupPlan0": "0xb6b264136af5bc396d9c8ea552c901bf501d1339a5d73408bca0f1d5ea682283"
+    }
+  ],
+  "due": "1796120737",
+  "catchUpCloses": "1796120857",
+  "nextPeriod": "1796120977"
+}

@@ -1,0 +1,78 @@
+{
+  "payerNonceAtSetupAndPayout": 10,
+  "missedBlock": 66184277,
+  "proxyDebtWeiBefore": 584291400000,
+  "repair": "0x8a9d5be223a53e42d3201e989735cfb7d5a0aa0e2a638c5a9154107753ec8ccf",
+  "callback": "0xf605fd8c9315515b01dc33f9c8e47556da7d98c8e150d8503ab2fb9d11f5f446",
+  "callbackTimestamp": 1796159261,
+  "paidTEST": 30,
+  "blockedChecks": [
+    {
+      "lasnaReaction": "0x68765316eda0c031d6cce37634f73a87b3b105c15afe52c9c0b1a5ce8596a43e",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0x2c9e827c3211f08dbc4d53ac10f155902be57bc27df0221bac8b7c144531b56b",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0x27030d1a0db2ec0306a3c19a3c437adaad7ae1b7bd4e50ff56e29489ef64f8b7",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0x1d962fbcb5fc1b6cda6d1b560fe8563ef4ed88cc7bcb230d02eafa08a8f8ffbd",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0xeb8ecb53b1429552b6e8680471aa73cda968bdc9ad27d63526a48d3b856ab07d",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0xa140efc0675d59da663fa3dab27641b0f11acb7e28838a9099d5e4c7a6dbf438",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    },
+    {
+      "lasnaReaction": "0xb231f8f527ba9066a02656b040a342d19216fd5dfcc588f9c56cfdc64ad0058c",
+      "atBaseBlock": 66184277,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000029ab4b540f6b863708fac2b07246e55e1dac4da8000000000000000000000000000000000000000000000000000000880a7b3940"
+      }
+    }
+  ],
+  "cronOrigin": "0xfff5217026a591a547fd8e034924140b367e9b7c8c80c88500dc90a2ee9fe0dc",
+  "recoveryReaction": "0xa31656b1221241b1ec96069cf3948d7f811722ee148787df2d58c3fae4821483",
+  "expiryCallback": "0xa68d014529da09268b59fa73f80c500cfc496260a58ef6348ccf6ac86fb37eec",
+  "paidSlot": 1
+}

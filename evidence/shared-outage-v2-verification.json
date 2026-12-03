@@ -1,0 +1,49 @@
+{
+  "payerNonceAtSetupAndPayout": 5,
+  "missedBlock": 66068850,
+  "proxyDebtWeiBefore": 1195603200000,
+  "repair": "0xb846ca5f47a7da372958c5dc50766f27b095d53ea632a545983c61173b74ad35",
+  "callback": "0xf58bd6038126806fb13fa60ec3a4fb590e4e30a62ad8fa914459c067412fef40",
+  "callbackTimestamp": 1796135661,
+  "paidTEST": 30,
+  "blockedChecks": [
+    {
+      "lasnaReaction": "0x152e6076d940e88392f4a5c80a322fc04c834e94e18bcc0e66d0cf44cd0707bb",
+      "atBaseBlock": 66068850,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000028b6552fc274ef67ccd3c5a8f7c9517a57cc7a3c000000000000000000000000000000000000000000000000000001165f810800"
+      }
+    },
+    {
+      "lasnaReaction": "0xc8ee73fbf05d1ec8cc75863f17cd16359a20de5151e4a63149a5d576675998a4",
+      "atBaseBlock": 66068850,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000028b6552fc274ef67ccd3c5a8f7c9517a57cc7a3c000000000000000000000000000000000000000000000000000001165f810800"
+      }
+    },
+    {
+      "lasnaReaction": "0x191543a266a4b6e18ab7366a92aed7fdeb3dc4a9479a9436c9ec35745e5e2dbf",
+      "atBaseBlock": 66068850,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000028b6552fc274ef67ccd3c5a8f7c9517a57cc7a3c000000000000000000000000000000000000000000000000000001165f810800"
+      }
+    },
+    {
+      "lasnaReaction": "0x3eafb40bfbf492f3421960e2d5a114a494f6380043722a2cb87511a1c4255903",
+      "atBaseBlock": 66068850,
+      "historicalProxyCallError": {
+        "code": 3,
+        "message": "execution reverted",
+        "data": "0x36c6c1a600000000000000000000000028b6552fc274ef67ccd3c5a8f7c9517a57cc7a3c000000000000000000000000000000000000000000000000000001165f810800"
+      }
+    }
+  ],
+  "cronOrigin": "0xfb58ea18b8047662deae9b7691aeb6fe325ae3d917b199e0425c394afbb7b6a4",
+  "recoveryReaction": "0xcb635320c46d0b49f8420d37cb12812f49bdf2b503b2902a22db4d351b774cec"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "hub": "0xf325bc70017b8de4a0f5f109a7aeea498cac35c7",
+  "payer": "0xF008aa8d3e71ac39CE85bCbD36ABD037b02D5CEd",
+  "browser": "Chrome with a local test signer",
+  "transactions": {
+    "claimTestCredit": "0xe08c04218be1e583bb329a49e7e40aa2cfb6258765f011366cbea2f5efa390c0",
+    "setPlan": "0xaa10490c5753f3d6d503fa83cdf7c37d94f5b6ced0fae2976ca144550f1469ff",
+    "cancelPlan": "0x1a512ff336f35d4593ba17624efbf197ec28fd3fc6db69ecfaae80d9969c60f6"
+  },
+  "gasFunding": "0x186545a89f66a10d50c9b4838033b90d026277f91af1469c715c798825f3d3e2",
+  "payout": "0x717ceda55c5e5842d8bbb2970a560edd6031f19290a8d13af6ce2e8a435603c5",
+  "receiptUrl": "https://sepolia.basescan.org/tx/0x717ceda55c5e5842d8bbb2970a560edd6031f19290a8d13af6ce2e8a435603c5",
+  "activity": "Family allowance · Version 1 · Period 1 · 30 TEST · On time View payment"
+}
