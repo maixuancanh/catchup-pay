@@ -1,4 +1,4 @@
-param([ValidatePattern('^[0-9]+(\.[0-9]{1,18})?$')][string]$Deposit = '2')
+param([ValidatePattern('^[0-9]+(\.[0-9]{1,18})?$')][string]$Deposit = '2', [switch]$CheckOnly)
 
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path -Parent $PSScriptRoot)
@@ -22,12 +22,30 @@ if ([bigint]$operatorBalance -le [bigint]$depositWei) {
 }
 $estimate = & $cast estimate $system 'depositTo(address)' $journal.scheduler --value $depositWei --from $journal.operator --rpc-url $rpc
 if ($LASTEXITCODE) { throw 'Lasna could not estimate the deposit. Check the operator balance.' }
-Write-Host "Sign the Lasna deposit of $Deposit lREACT. The system will settle the scheduler debt first."
-$receipt = & $cast send $system 'depositTo(address)' $journal.scheduler --value $depositWei --legacy --account catchup --from $journal.operator --rpc-url $rpc --json
-if ($LASTEXITCODE) { throw 'Lasna deposit failed.' }
+$gasLimit = [long][math]::Ceiling([double]$estimate * 1.25)
+$gasPrice = & $cast gas-price --rpc-url $rpc
+if ($LASTEXITCODE -or [bigint]$gasPrice -le 0) { throw 'Could not read the Lasna gas price.' }
+if ([bigint]$operatorBalance -lt ([bigint]$depositWei + [bigint]$gasLimit * [bigint]$gasPrice)) {
+    throw 'Insufficient lREACT for the deposit plus its gas limit.'
+}
+$nonce = & $cast nonce $journal.operator --rpc-url $rpc
+if ($LASTEXITCODE) { throw 'Could not read the confirmed nonce.' }
+$pending = & $cast nonce $journal.operator --block pending --rpc-url $rpc
+if ($LASTEXITCODE -or $nonce -ne $pending) { throw 'Check the pending operator transaction before depositing.' }
+Write-Host "Lasna deposit $Deposit lREACT | gas limit $gasLimit | gas price $gasPrice wei | nonce $nonce"
+if ($CheckOnly) { return }
+Write-Host 'Enter the catchup keystore password at the Foundry prompt.'
+# Keep the hash even if waiting for a Lasna receipt fails.
+$output = & $cast send $system 'depositTo(address)' $journal.scheduler --value $depositWei --gas-limit $gasLimit --gas-price $gasPrice --nonce $nonce --legacy --account catchup --from $journal.operator --rpc-url $rpc --async 2>&1
+$sendExit = $LASTEXITCODE
+if ($sendExit) { throw "Foundry send ($sendExit): $($output -join [Environment]::NewLine)" }
+$hash = $output | ForEach-Object { "$_".Trim() } | Where-Object { $_ -match '^0x[0-9a-fA-F]{64}$' } | Select-Object -Last 1
+if (!$hash) { throw "Check operator nonce $nonce before retrying. Foundry returned: $output" }
+Write-Host "Submitted Lasna deposit $hash"
+$receipt = & $cast receipt $hash --rpc-url $rpc --json
+if ($LASTEXITCODE) { throw "Receipt lookup failed for $hash. Inspect this transaction before retrying." }
 $tx = $receipt | ConvertFrom-Json
-if ($tx.status -notin 1, '0x1') { throw 'Lasna deposit reverted.' }
-$tx.transactionHash
-$env:CATCHUP_LIVE_REFILL = $tx.transactionHash
+if ($tx.status -notin 1, '0x1') { throw "Lasna deposit reverted: $hash" }
+$env:CATCHUP_LIVE_REFILL = $hash
 node web/verify-live-restored.mjs
 if ($LASTEXITCODE) { throw 'The new schedule did not pass verification. Inspect the recorded transactions.' }
