@@ -11,9 +11,9 @@ const scaleEnd = 180
 const allowance = 30
 const startingBalance = 100
 const recoveryOutcomes = [
-  { label: 'Restored within 480 seconds', amount: '30 TEST', result: 'One late installment', hash: outage.callback },
-  { label: 'Restored after the deadline', amount: '0 TEST', result: 'Expired installment', hash: lateOutage.expiryCallback },
-  { label: 'Next scheduled period', amount: '30 TEST', result: 'One on-time installment', hash: lateOutage.callback },
+  { label: 'Restored within 480 seconds', amount: '30 TEST', result: 'Refill at +79s · paid at +89s', hash: outage.callback },
+  { label: 'Restored after the deadline', amount: '0 TEST', result: 'Refill at +481s · expiry recorded at +482s', hash: lateOutage.expiryCallback },
+  { label: 'Next scheduled period', amount: '30 TEST', result: 'Due at +600s · paid at +603s', hash: lateOutage.callback },
 ]
 
 export function RecoveryWorkbench({ onLive }: { onLive: () => void }) {
@@ -61,6 +61,12 @@ export function RecoveryWorkbench({ onLive }: { onLive: () => void }) {
       window.removeEventListener('wheel', resumeScroll)
       window.removeEventListener('touchmove', resumeScroll)
       window.cancelAnimationFrame(frame)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (window.location.hash === '#proof') {
+      document.getElementById('proof')?.scrollIntoView({ behavior: 'instant' })
     }
   }, [])
 
@@ -143,7 +149,7 @@ export function RecoveryWorkbench({ onLive }: { onLive: () => void }) {
     <section id="proof" className="bench-proof" aria-labelledby="bench-proof-title">
       <span className="bench-label">Recorded on Base Sepolia and Lasna</span>
       <h2 id="bench-proof-title">What gets paid after an outage?</h2>
-      <p>Two testnet vaults used the same 480-second catch-up window. An operator restored callback funding at different times. Both payers left their schedules running.</p>
+      <p>Times are measured from the first due date. Both testnet vaults had the same 480-second catch-up deadline. An operator restored callback funding at different times. Both payers left their schedules running.</p>
       <ul className="outage-outcomes">
         {recoveryOutcomes.map(row => <li key={row.hash}>
           <span>{row.label}<small>{row.result}</small></span>
